@@ -1,0 +1,114 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.hero {
+  position: relative;
+
+  height: 100vh;
+
+  overflow: hidden;
+}
+
+.layer {
+  position: absolute;
+
+  top: -80px;
+
+  left: -80px;
+
+  right: -80px;
+
+  bottom: -80px;
+
+  background-repeat: no-repeat;
+
+  background-position: center;
+
+  background-size: cover;
+
+  will-change: transform;
+
+  margin: 0;
+  padding: 0;
+}
+
+/* 天空 */
+
+.sky {
+  background-image: url("/sky.jpg");
+  z-index: 1;
+}
+
+/* 云 */
+
+.cloud {
+  background-image: url("/cloud.png");
+  height: 130%;
+  z-index: 2;
+}
+
+/* 远山 */
+
+.mountain-back {
+  background-image: url("/mountain-back.png");
+
+  z-index: 3;
+}
+
+/* 近山 */
+
+.mountain-front {
+  background-image: url("/mountain-front.png");
+  width: 120%;
+  height: 130%;
+  z-index: 4;
+}
+
+/* 雾 */
+
+.fog {
+  background-image: url("/fog.png");
+
+  z-index: 5;
+
+  width: 150%;
+}
+
+.hero-content {
+  position: relative;
+
+  z-index: 3;
+
+  max-width: 1700px;
+
+  width: 90%;
+}
+
+.hero-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  z-index: 6;
+
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.45));
+}
+
+nav {
+  position: absolute;
+
+  top: 40px;
+
+  width: min(1700px, 90%);
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  z-index: 3;
+}
