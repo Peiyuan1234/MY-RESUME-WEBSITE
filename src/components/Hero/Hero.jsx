@@ -40,9 +40,7 @@ export default function Hero() {
           ${mouse.x * 15}px,
           ${mouse.y * 8}px,
           0
-          )
-
-          `,
+          )`,
         }}
       />
 
@@ -53,12 +51,10 @@ export default function Hero() {
         style={{
           transform: `
           translate3d(
-          ${mouse.x * 25}px,
+          ${mouse.x * 15}px,
           ${mouse.y * 15}px,
           0
-          )
-
-          `,
+          )`,
         }}
       />
 
@@ -69,12 +65,10 @@ export default function Hero() {
         style={{
           transform: `
           translate3d(
-          ${mouse.x * 45}px,
+          ${mouse.x * 30}px,
           ${mouse.y * 20}px,
           0
-          )
-
-          `,
+          )`,
         }}
       />
 
@@ -85,12 +79,10 @@ export default function Hero() {
         style={{
           transform: `
           translate3d(
-          ${mouse.x * 90}px,
+          ${mouse.x * 60}px,
           ${mouse.y * 30}px,
           0
-          )
-
-          `,
+          )`,
         }}
       />
 
@@ -104,9 +96,7 @@ export default function Hero() {
           ${mouse.x * 160}px,
           ${mouse.y * 40}px,
           0
-          )
-
-          `,
+          )`,
         }}
       />
 

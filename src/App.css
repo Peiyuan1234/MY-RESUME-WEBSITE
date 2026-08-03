@@ -30,11 +30,7 @@ section {
   justify-content: center;
 }
 
-.menu {
-  display: flex;
 
-  gap: 50px;
-}
 
 button {
   border: 0;
@@ -60,29 +56,8 @@ h1 {
   font-size: 24px;
 }
 
-.about {
-  background: linear-gradient(120deg, #fff, #f3ddff);
-}
 
-.about-inner {
-  width: min(1700px, 90%);
 
-  display: flex;
-
-  gap: 100px;
-
-  align-items: center;
-}
-
-.avatar {
-  width: 350px;
-
-  height: 350px;
-
-  border-radius: 50%;
-
-  object-fit: cover;
-}
 
 .stats {
   display: flex;
