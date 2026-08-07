@@ -1,18 +1,21 @@
+main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
 
+  overflow: hidden;
+}
 
-main{
+main > * {
+  height: 130vh;
 
-width:100%;
-
-min-height:100vh;
-
-overflow:hidden;
-
+  flex-shrink: 0;
+  overflow: hidden;
 }
 
 body {
   margin: 0;
-
+  padding: 0;
   font-family: "Inter", Arial, sans-serif;
 
   background: #faf7ff;
@@ -21,7 +24,11 @@ body {
 }
 
 section {
+  position: relative;
+
   min-height: 100vh;
+
+  height: 100%;
 
   display: flex;
 
@@ -29,8 +36,6 @@ section {
 
   justify-content: center;
 }
-
-
 
 button {
   border: 0;
@@ -56,81 +61,18 @@ h1 {
   font-size: 24px;
 }
 
-
-
-
 .stats {
   display: flex;
 
   gap: 80px;
 }
 
-.projects {
-  flex-direction: column;
-}
-
-.project-grid {
-  width: min(1700px, 90%);
-
-  display: grid;
-
-  grid-template-columns: repeat(3, 1fr);
-
-  gap: 40px;
-}
-
-.project-card {
-  height: 600px;
-
-  border-radius: 40px;
-
-  overflow: hidden;
-
-  background: white;
-
-  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.15);
-}
-
-.project-card img {
-  width: 100%;
-
-  height: 80%;
-
-  object-fit: cover;
-}
-
-.project-card div {
-  padding: 30px;
-}
-
-.skills {
-  flex-direction: column;
-}
-
-.skill-grid {
-  width: min(1700px, 90%);
-
-  display: grid;
-
-  grid-template-columns: repeat(5, 1fr);
-
-  gap: 30px;
-}
-
-.skill-card {
-  padding: 50px;
-
-  border-radius: 35px;
-
-  background: rgba(255, 255, 255, 0.5);
-
-  backdrop-filter: blur(30px);
-}
-
 .contact {
   background: linear-gradient(135deg, #ff8bd8, #8b7cff);
 
   color: white;
+
+  font-weight: 700;
 
   flex-direction: column;
 }

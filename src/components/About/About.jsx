@@ -1,7 +1,5 @@
 import { motion } from "framer-motion";
-
 import { useRef } from "react";
-
 import { useInView } from "framer-motion";
 
 import "./About.css";
@@ -46,89 +44,73 @@ export default function About() {
   ];
 
   return (
-    <section className="about" ref={sectionRef}>
-      {/* 背景人物 */}
+    <div id="About_Postion">
+      <section className="about" ref={sectionRef}>
+        {/* 背景 */}
 
-      <div className="about-background">
-        <img src="/avatar.png" />
-      </div>
+        <div className="page-background">
+          <img src="/avatar.png" />
+        </div>
 
-      <div className="about-gradient" />
+        <div className="about-gradient" />
 
-      <div className="about-container">
-        {/* 左侧 */}
+        <div className="about-container">
+          {/* 左侧 */}
 
-        <motion.div
-          className="about-left"
-          initial={{
-            opacity: 0,
+          <motion.div
+            className="about-left"
+            initial={{
+              opacity: 0,
+              x: -120,
+              y: 80,
+            }}
+            animate={
+              isInView
+                ? { opacity: 1, x: 0, y: 0 }
+                : { opacity: 0, x: -120, y: 80 }
+            }
+            transition={{
+              duration: 1.6,
+              ease: [0.16, 1, 0.3, 1],
+            }}
+          >
+            <h1>
+              <br />
+              PROJECT EXPERIENCE
+            </h1>
+            <div className="about-tag">AI DESIGNER / CREATIVE ENGINEER</div>
 
-            x: -120,
+            <p className="gradient-text">
+              专注AI应用开发、交互设计与工程落地， 持续探索人机协作的创作边界。
+            </p>
+          </motion.div>
 
-            y: 80,
-          }}
-          animate={
-            isInView
-              ? {
-                  opacity: 1,
+          {/* 右侧 */}
 
-                  x: 0,
+          <div className="about-right">
+            <div className="right-title">
+              <br />
+              DESIGN | RESEARCH
+            </div>
 
-                  y: 0,
-                }
-              : {
-                  opacity: 0,
+            <div className="about-list">
+              {items.map((item, index) => (
+                <div className="expand-card" key={index}>
+                  <div className="card-head">
+                    <span>0{index + 1}</span>
 
-                  x: -120,
+                    <h3>{item.title}</h3>
+                  </div>
 
-                  y: 80,
-                }
-          }
-          transition={{
-
-          duration:2.5,
-
-          ease:[0.16,1,0.3,1]
-
-          }}
-        >
-
-          <h1>
-            <br />
-            AI 设计书
-          </h1>
-          <div className="about-tag">AI DESIGNER / CREATIVE ENGINEER</div>
-
-          <p className="gradient-text">
-            专注AI应用开发、交互设计与工程落地， 持续探索人机协作的创作边界。
-          </p>
-        </motion.div>
-
-        {/* 右侧 */}
-
-        <div className="about-right">
-          <div className="right-title">
-            <br />
-            DESIGN | RESEARCH
-          </div>
-
-          <div className="about-list">
-            {items.map((item, index) => (
-              <div className="expand-card" key={index}>
-                <div className="card-head">
-                  <span>0{index + 1}</span>
-
-                  <h3>{item.title}</h3>
+                  <div className="card-content">
+                    <p>{item.desc}</p>
+                  </div>
                 </div>
-
-                <div className="card-content">
-                  <p>{item.desc}</p>
-                </div>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </div>
   );
 }

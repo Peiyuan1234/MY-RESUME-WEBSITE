@@ -12,7 +12,7 @@
   color: white;
 }
 
-.about-background {
+.page-background {
   position: absolute;
 
   inset: 0;
@@ -20,7 +20,7 @@
   z-index: 0;
 }
 
-.about-background img {
+.page-background img {
   width: 100%;
 
   height: 100%;
@@ -42,9 +42,7 @@
   z-index: 1;
 
   background: linear-gradient(
-    180deg,
-    rgba(5, 5, 15, 0.95),
-    rgba(120, 80, 180, 0.65)
+    180deg,rgba(1, 1, 48, 0.805),rgb(89, 73, 112),rgba(91, 73, 112, 0.8),rgba(114, 114, 148, 0.465)
   );
 }
 
@@ -162,7 +160,7 @@
 
   font-weight: 600;
 
-  background: linear-gradient(90deg, #111, #8c65ff);
+  background: linear-gradient(90deg, #111, #5a38bf);
 
   -webkit-background-clip: text;
 

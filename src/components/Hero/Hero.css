@@ -1,13 +1,11 @@
-
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
+
 .hero {
   position: relative;
-
-  height: 100vh;
 
   overflow: hidden;
 }
@@ -99,7 +97,6 @@
 
 .menu {
   display: flex;
-
 
   gap: 50px;
 }
